@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<!-- 
+  ============================================
+  PAGE PROJETS - PORTFOLIO DE TONY
+  ============================================
+  
+  Cette page affiche TOUS les projets de Tony
+  (contrairement à index.html qui en affiche juste quelques-uns)
+  
+============================================ -->
+
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mes Projets - Tony Arnold Christveille</title>
+  <meta name="description" content="Tous les projets de Tony Arnold Christveille">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- ============================================
+       NAVIGATION (Menu en haut)
+       ============================================ -->
+  <nav class="navbar">
+    <div class="navbar-container">
+      <div class="logo">
+        <h1>SOTAC</h1>
+      </div>
+      <ul class="nav-menu">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="projets.html" class="active">Projets</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ============================================
+       SECTION : EN-TÊTE DE LA PAGE PROJETS
+       ============================================ -->
+  <section class="projects-header">
+    <!-- 
+      Cette section est l'en-tête de la page projets
+      Elle contient le titre et une description
+    -->
+
+    <div class="container">
+      <h1>Mes Projets</h1>
+      <!-- Grand titre de la page -->
+
+      <p class="projects-intro">
+        Découvrez tous les projets sur lesquels j'ai travaillé. 
+        Chaque projet représente une expérience d'apprentissage unique.
+      </p>
+      <!-- Description de la page -->
+    </div>
+  </section>
+
+  <!-- ============================================
+       SECTION : GRILLE DE PROJETS
+       ============================================ -->
+  <section class="projects-list">
+    <!-- 
+      Cette section contient la grille de projets
+      Les projets s'affichent côte à côte sur grand écran
+      Et en colonne sur petit écran (mobile)
+    -->
+
+    <div class="container">
+      <div class="projects-grid">
+        <!-- 
+          <div class="projects-grid"> : Grille CSS pour afficher les projets
+          Utilise CSS Grid pour créer une mise en page responsive
+        -->
+
+        <!-- ========== PROJET 1 ========== -->
+        <article class="project-card">
+          <!-- 
+            <article class="project-card"> : Carte individuelle pour un projet
+            <article> : Balise sémantique pour un article/contenu indépendant
+            class="project-card" : Classe CSS pour styliser la carte
+          -->
+
+          <h2>Poubelle Intelligente</h2>
+          <!-- 
+            <h2> : Titre du projet
+            C'est le nom du projet
+          -->
+
+          <p class="project-description">
+            Un système de poubelle intelligente qui détecte automatiquement le type de déchet
+            et le trie dans le bon compartiment. Utilise des capteurs et un système de classification
+            pour améliorer le recyclage et réduire les erreurs de tri.
+          </p>
+          <!-- 
+            <p class="project-description"> : Description du projet
+            Explique ce que le projet fait et pourquoi c'est important
+          -->
+
+          <div class="project-details">
+            <!-- Conteneur pour les détails du projet -->
+
+            <div class="project-tech">
+              <!-- 
+                <div class="project-tech"> : Conteneur pour les technologies
+                Affiche les technologies utilisées sous forme de badges
+              -->
+
+              <span class="tech-badge">IoT</span>
+              <!-- Badge pour la technologie IoT -->
+
+              <span class="tech-badge">Capteurs</span>
+              <!-- Badge pour les capteurs -->
+
+              <span class="tech-badge">Algorithme</span>
+              <!-- Badge pour l'algorithme -->
+            </div>
+
+            <div class="project-meta">
+              <!-- 
+                <div class="project-meta"> : Métadonnées du projet
+                Affiche des infos supplémentaires (date, statut, etc.)
+              -->
+
+              <span class="project-date">2026</span>
+              <!-- Date du projet -->
+
+              <span class="project-status">Terminer</span>
+              <!-- Statut du projet -->
+            </div>
+          </div>
+
+        </article>
+
+        <!-- ========== PROJET 2 ========== -->
+        <article class="project-card">
+          <!-- Deuxième projet (même structure que le premier) -->
+
+          <h2>Gestion d'un répertoire téléphonique en C</h2>
+          
+
+          <p class="project-description">
+            Un programme complet en langage C pour gérer un répertoire de contacts téléphoniques.
+            Permet d'ajouter, modifier, supprimer, rechercher et afficher les contacts.
+            Utilise des structures de données et des fichiers pour la persistance des données.
+          </p>
+          
+
+          <div class="project-details">
+            <div class="project-tech">
+              <span class="tech-badge">Langage C</span>
+              
+
+              <span class="tech-badge">Structures</span>
+              <!-- Badge pour les structures de données -->
+
+              <span class="tech-badge">Fichiers</span>
+              <!-- Badge pour la gestion des fichiers -->
+            </div>
+
+            <div class="project-meta">
+              <span class="project-date">2026</span>
+              <!-- Date du projet -->
+
+              <span class="project-status">Terminer</span>
+              <!-- Statut du projet -->
+            </div>
+          </div>
+
+        </article>
+
+      </div>
+      <!-- Fin de la grille de projets -->
+
+    </div>
+    <!-- Fin du conteneur -->
+
+  </section>
+  <!-- Fin de la section projets -->
+
+  <!-- ============================================
+       PIED DE PAGE (Footer)
+       ============================================ -->
+  <footer class="footer">
+    <!-- 
+      <footer> : Pied de page (en bas du site)
+      Généralement contient : copyright, liens, infos de contact, etc.
+    -->
+
+    <div class="container">
+      <p>&copy; 2024 Tony Arnold Christveille. Tous droits réservés.</p>
+      <!-- Copyright -->
+
+      <p>
+        Créé avec HTML et CSS | 
+        <a href="mailto:songatony96@gmail.com">Contactez-moi</a>
+      </p>
+      <!-- Lien de contact -->
+    </div>
+
+  </footer>
+
+</body>
+
+</html>
